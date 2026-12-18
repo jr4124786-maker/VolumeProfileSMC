@@ -442,5 +442,8 @@
   "USD_JPY|Repique no POC|2026-12-17": true,
   "EUR_USD|Repique no POC|2026-12-17": true,
   "USD_JPY|rompeu_minima_dia_anterior|2026-12-17": true,
-  "BTC_USD|rompeu_maxima_dia_anterior|2026-12-17": true
+  "BTC_USD|rompeu_maxima_dia_anterior|2026-12-17": true,
+  "EUR_USD|rompeu_maxima_dia_anterior|2026-12-18": true,
+  "GBP_USD|rompeu_maxima_dia_anterior|2026-12-18": true,
+  "USD_JPY|Rompimento de baixa|2026-12-18": true
 }
