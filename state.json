@@ -466,5 +466,7 @@
   "BTC_USD|rompeu_minima_dia_anterior|2026-12-28": true,
   "USD_JPY|rompeu_maxima_dia_anterior|2026-12-28": true,
   "EUR_USD|rompeu_minima_dia_anterior|2026-12-29": true,
-  "GBP_USD|rompeu_minima_dia_anterior|2026-12-29": true
+  "GBP_USD|rompeu_minima_dia_anterior|2026-12-29": true,
+  "GBP_USD|rompeu_minima_dia_anterior|2026-12-30": true,
+  "USD_JPY|rompeu_minima_dia_anterior|2026-12-30": true
 }
